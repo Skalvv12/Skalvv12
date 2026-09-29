@@ -8,5 +8,5 @@ I've also self-studied DL and computer science:
 - Computer architecture  
 
 
-Finance background (Ukraine)
+Finance background 
 
